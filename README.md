@@ -1,5 +1,7 @@
 # CTC Monitor MCP
 
+> **Shelved on 5 December 2026.** CTC Monitor is switched off: www.comparethecloud.net/monitor now redirects to the Compare the Cloud home page, so this server returns no stories. The npm package is deprecated. This repository is archived and kept for reference.
+
 Global tech intelligence for any AI agent that speaks MCP. Point Claude, Cursor, Windsurf, Zed, or any other MCP-aware tool at this server and ask what the world's tech press is reporting right now, in any region you care about.
 
 Most AI assistants see the internet through a narrow US-tech-Twitter lens. CTC Monitor pulls stories from 500+ sources across China, South-East Asia, India, MENA, Africa, Latin America, Europe, Korea, Taiwan, Japan, and the Pacific, scores them for velocity and geographic novelty, caps western-source dominance, and translates non-English headlines. Your agent gets a genuinely global view of what's moving in tech.
@@ -126,7 +128,7 @@ Set your region preferences at https://www.comparethecloud.net/monitor/preferenc
 
 ## Support
 
-- Issues and feature requests: https://github.com/comparethecloud/nolan/issues
+- Issues and feature requests: https://github.com/danielctc/ctc-monitor-mcp/issues
 - Help and integration questions: https://www.comparethecloud.net/monitor/help
 - Press and partnership enquiries: the press page on comparethecloud.net
 
